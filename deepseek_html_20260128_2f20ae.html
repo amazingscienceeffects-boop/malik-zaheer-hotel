@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MALIK ZAHEER HOTEL | Premium Dining in Haroonabad</title>
+    <meta name="description" content="Experience premium halal dining at MALIK ZAHEER HOTEL in Haroonabad. All-you-can-eat, vegan options, and our famous tea selection in a trendy atmosphere.">
+    <meta name="keywords" content="restaurant Haroonabad, halal food, vegan options, all-you-can-eat, casual dining, tea selection, family restaurant">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="MALIK ZAHEER HOTEL | Premium Dining in Haroonabad">
+    <meta property="og:description" content="Trendy casual restaurant with halal, vegan & vegetarian options. Open until midnight.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23d4a574%22>🍽️</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary: #D4A574;
+            --primary-dark: #B08C5C;
+            --primary-light: #E8D1B5;
+            --secondary: #2C3E50;
+            --accent: #E74C3C;
+            --light: #F8F9FA;
+            --light-gray: #E9ECEF;
+            --medium-gray: #6C757D;
+            --dark-gray: #343A40;
+            --white: #FFFFFF;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.12);
+            --border-radius: 12px;
+            --border-radius-sm: 6px;
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        /* CSS Reset */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary), var(--primary-dark));
+        }
+
+        h3 {
+            font-size: 1.75rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--medium-gray);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        section {
+            padding: 6rem 0;
+        }
+
+        .section-alt {
+            background-color: var(--light);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-center h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: #1a252f;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* Rating */
+        .rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            box-shadow: var(--shadow);
+        }
+
+        .stars {
+            color: #FFC107;
+            display: flex;
+        }
+
+        /* Cards */
+        .card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            padding: 2.5rem;
+            transition: var(--transition);
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .card-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+            font-size: 1.8rem;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--secondary);
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .logo-sub {
+            font-size: 0.8rem;
+            color: var(--medium-gray);
+            display: block;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 400;
+            margin-top: -5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--secondary);
+            z-index: 1001;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 12rem;
+            padding-bottom: 8rem;
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .hero-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .highlight-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .highlight-icon {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-top: 0.3rem;
+        }
+
+        /* Menu Section */
+        .menu-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .menu-category h3 {
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .item-title {
+            font-weight: 600;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .item-desc {
+            font-size: 0.9rem;
+            color: var(--medium-gray);
+        }
+
+        .item-price {
+            font-weight: 700;
+            color: var(--primary);
+            white-space: nowrap;
+            margin-left: 1rem;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+        }
+
+        .contact-form .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea,
+        .contact-form select {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            border: 1px solid var(--light-gray);
+            border-radius: var(--border-radius-sm);
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: var(--white);
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus,
+        .contact-form select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(212, 165, 116, 0.2);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-details > div {
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-top: 0.2rem;
+            min-width: 20px;
+        }
+
+        .map-container {
+            height: 350px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: var(--light-gray);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--medium-gray);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--secondary);
+            color: var(--white);
+            padding: 5rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo span {
+            color: var(--primary);
+        }
+
+        .footer-sub {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-heading {
+            color: var(--white);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            h2 {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .about-image {
+                order: -1;
+            }
+            
+            .menu-categories {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 1rem 0;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 6rem 2rem 2rem;
+                box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+                transition: right 0.3s ease;
+                z-index: 1000;
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding-top: 10rem;
+                padding-bottom: 5rem;
+                background-attachment: scroll;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            
+            .about-highlights {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 4rem 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero-buttons .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .menu-categories {
+                grid-template-columns: 1fr;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .card {
+                padding: 2rem;
+            }
+        }
+    </style>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#home" class="logo">
+                    MALIK ZAHEER <span>HOTEL</span>
+                    <span class="logo-sub">Premium Dining & Hospitality</span>
+                </a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="rating">
+                <div class="stars" aria-label="4.2 star rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>4.2 (320+ Reviews)</span>
+            </div>
+            
+            <h1>Experience Premium Dining in Haroonabad</h1>
+            <p>Where traditional flavors meet modern atmosphere. A perfect spot for family gatherings, friends' meetups, and memorable dining experiences.</p>
+            
+            <div class="hero-info">
+                <div class="info-item">
+                    <i class="far fa-clock"></i>
+                    <span>8:00 AM – 12:00 PM (Wed-Tue)</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>J49P+W9V, Bypass, Haroonabad</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-tag"></i>
+                    <span>Rs 500 – 1,000 per person</span>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="tel:03024579048" class="btn btn-primary">
+                    <i class="fas fa-phone-alt"></i> Call Now
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-directions"></i> Get Directions
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-calendar-check"></i> Reserve a Table
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Our Hotel & Restaurant</h2>
+                    <p>Welcome to MALIK ZAHEER HOTEL, Haroonabad's premier destination for exceptional dining and hospitality. Established with a vision to create memorable culinary experiences, we've become a local favorite known for our warm atmosphere and delicious food.</p>
+                    <p>Our restaurant is particularly popular among college students, groups, and tourists looking for authentic flavors in a relaxed, trendy setting. We pride ourselves on creating a welcoming environment where everyone feels at home.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-users highlight-icon"></i>
+                            <div>
+                                <h4>Group Friendly</h4>
+                                <p>Perfect for gatherings & celebrations</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-leaf highlight-icon"></i>
+                            <div>
+                                <h4>Vegan Options</h4>
+                                <p>Delicious plant-based menu items</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle highlight-icon"></i>
+                            <div>
+                                <h4>Halal Certified</h4>
+                                <p>100% halal ingredients & preparation</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-child highlight-icon"></i>
+                            <div>
+                                <h4>Family Friendly</h4>
+                                <p>Perfect environment for all ages</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Malik Zaheer Hotel interior dining area" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section-alt">
+        <div class="container">
+            <div class="text-center">
+                <h2>Our Menu & Offerings</h2>
+                <p class="container" style="max-width: 700px;">From traditional favorites to modern creations, our menu offers something for every taste and occasion.</p>
+            </div>
+            
+            <div class="menu-categories">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>All-You-Can-Eat</h3>
+                    <p>Unlimited servings of our most popular dishes. Perfect for groups with big appetites.</p>
+                    
+                    <div class="menu-item">
+                        <div>
+                            <div class="item-title">Mixed Grill Platter</div>
+                            <div class="item-desc">Selection of our finest grilled meats and vegetables</div>
+                        </div>
+                        <div class="item-price">Rs 850</div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div>
+                            <div class="item-title">Weekend Special Buffet</div>
+                            <div class="item-desc">Different specialties each weekend with 15+ dishes</div>
+                        </div>
+                        <div class="item-price">Rs 950</div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Vegan & Vegetarian</h3>
+                    <p>Delicious plant-based options that don't compromise on flavor or quality.</p>
+                    
+                    <div class="menu-item">
+                        <div>
+                            <div class="item-title">Seasonal Vegetable Platter</div>
+                            <div class="item-desc">Fresh vegetables with our special blend of spices</div>
+                        </div>
+                        <div class="item-price">Rs 550</div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div>
+                            <div class="item-title">Lentil & Legume Special</div>
+                            <div class="item-desc">Traditional lentil dishes with a modern presentation</div>
+                        </div>
+                        <div class="item-price">Rs 500</div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>Great Tea Selection</h3>
+                    <p>Our famous tea varieties, carefully selected and perfectly brewed.</p>
+                    
+                    <div class="menu-item">
+                        <div>
+                            <div class="item-title">Special Karak Chai</div>
+                            <div class="item-desc">Strong, flavorful tea with special spices</div>
+                        </div>
+                        <div class="item-price">Rs 150</div>
+                    </div>
+                    
+                    <div class="menu-item">
+                        <div>
+                            <div class="item-title">Green Tea Infusion</div>
+                            <div class="item-desc">Refreshing green tea with mint and lemon</div>
+                        </div>
+                        <div class="item-price">Rs 200</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities & Services -->
+    <section id="amenities">
+        <div class="container">
+            <div class="text-center">
+                <h2>Amenities & Services</h2>
+                <p class="container" style="max-width: 700px;">We're committed to providing a comfortable and accessible experience for all our guests.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-wheelchair"></i>
+                    </div>
+                    <h3>Wheelchair Accessible</h3>
+                    <p>Fully accessible entrance, parking, restrooms, and seating areas for guests with mobility needs.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Ample Parking</h3>
+                    <p>Free parking lot and street parking available. Usually plenty of parking space for all guests.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Private Dining Room</h3>
+                    <p>Perfect for special occasions, family gatherings, or business meetings in a private setting.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Multiple Service Options</h3>
+                    <p>Dine-in, takeout, and outdoor seating available to suit your preference.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-utensil-spoon"></i>
+                    </div>
+                    <h3>All-Day Dining</h3>
+                    <p>Brunch, lunch, and dinner served with table service in both indoor and outdoor seating areas.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Late-Night Food</h3>
+                    <p>Open until midnight with a special late-night menu for night owls and late gatherings.</p>
+                </div>
+            </div>
+            
+            <!-- Payment & Reservation Info -->
+            <div style="margin-top: 4rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="card">
+                    <h3>Payment Information</h3>
+                    <p><i class="fas fa-money-bill-wave contact-icon"></i> <strong>Cash-only payments</strong></p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;"><em>Note: We currently accept cash payments only. There's an ATM located nearby for convenience.</em></p>
+                </div>
+                
+                <div class="card">
+                    <h3>Reservation Note</h3>
+                    <p><i class="fas fa-calendar-alt contact-icon"></i> <strong>Reservations Recommended</strong></p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;"><em>Due to popularity, there's usually a wait during peak hours (7-9:30 PM). We recommend making reservations in advance.</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-alt">
+        <div class="container">
+            <div class="text-center">
+                <h2>Contact & Reservations</h2>
+                <p class="container" style="max-width: 700px;">Get in touch, visit us, or make a reservation for your next dining experience.</p>
+            </div>
+            
+            <div class="contact-container">
+                <div>
+                    <h3>Make a Reservation</h3>
+                    <p>We accept reservations for lunch and dinner. Fill out the form below and we'll confirm your booking shortly.</p>
+                    
+                    <div class="contact-form">
+                        <form id="reservationForm" aria-label="Reservation form">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Name" required aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="tel" id="phone" placeholder="Phone Number" required aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="date" id="date" placeholder="Date" required aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <select id="time" required aria-required="true">
+                                    <option value="" disabled selected>Select Preferred Time</option>
+                                    <option value="lunch">Lunch (12:00 PM - 3:00 PM)</option>
+                                    <option value="dinner">Dinner (6:00 PM - 10:00 PM)</option>
+                                    <option value="late">Late Night (10:00 PM - 12:00 AM)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <select id="guests" required aria-required="true">
+                                    <option value="" disabled selected>Number of Guests</option>
+                                    <option value="1-2">1-2 Guests</option>
+                                    <option value="3-4">3-4 Guests</option>
+                                    <option value="5-6">5-6 Guests</option>
+                                    <option value="7+">7+ Guests</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="message" rows="4" placeholder="Special Requests or Dietary Requirements"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i class="fas fa-paper-plane"></i> Submit Reservation Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <div>
+                        <h3>Contact Details</h3>
+                        
+                        <div class="contact-details">
+                            <div>
+                                <i class="fas fa-map-marker-alt contact-icon"></i>
+                                <div>
+                                    <strong>Location</strong>
+                                    <p>J49P+W9V, Bypass, Haroonabad, Pakistan</p>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <i class="fas fa-phone contact-icon"></i>
+                                <div>
+                                    <strong>Phone Number</strong>
+                                    <p><a href="tel:03024579048">0302-4579048</a></p>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <i class="far fa-clock contact-icon"></i>
+                                <div>
+                                    <strong>Opening Hours</strong>
+                                    <p>Wednesday to Tuesday: 8:00 AM – 12:00 PM</p>
+                                    <p style="font-size: 0.9rem; margin-top: 0.3rem;"><em>Closed for maintenance on first Monday of each month</em></p>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <i class="fas fa-tag contact-icon"></i>
+                                <div>
+                                    <strong>Average Price Range</strong>
+                                    <p>Rs 500 – 1,000 per person</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-buttons" style="justify-content: flex-start; margin-top: 1.5rem;">
+                            <a href="tel:03024579048" class="btn btn-primary">
+                                <i class="fas fa-phone-alt"></i> Call Now
+                            </a>
+                            <a href="https://maps.google.com/?q=J49P+W9V+Bypass+Haroonabad+Pakistan" target="_blank" class="btn btn-outline">
+                                <i class="fas fa-directions"></i> Open in Maps
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3>Find Us on Google Maps</h3>
+                        <div class="map-container">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marked-alt" style="font-size: 3rem; margin-bottom: 1rem; color: var(--primary);"></i>
+                                <p><strong>MALIK ZAHEER HOTEL</strong></p>
+                                <p>J49P+W9V, Bypass, Haroonabad</p>
+                                <a href="https://maps.google.com/?q=J49P+W9V+Bypass+Haroonabad+Pakistan" target="_blank" class="btn btn-outline" style="margin-top: 1.5rem;">
+                                    <i class="fas fa-external-link-alt"></i> Open in Google Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">MALIK ZAHEER <span>HOTEL</span></div>
+                    <p class="footer-sub">Premium Dining & Hospitality in Haroonabad since 2010</p>
+                    <p>Experience the perfect blend of traditional flavors and modern atmosphere at Haroonabad's favorite dining destination.</p>
+                    
+                    <div class="rating" style="margin-top: 1.5rem; background-color: rgba(255, 255, 255, 0.1);">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span>4.2 Rating</span>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook page">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram profile">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter profile">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Google Maps location">
+                            <i class="fab fa-google"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Opening Hours</h4>
+                    <ul class="footer-links">
+                        <li><strong>Wednesday to Tuesday</strong></li>
+                        <li>8:00 AM – 12:00 PM</li>
+                        <li style="margin-top: 1rem;">Brunch: 8:00 AM - 12:00 PM</li>
+                        <li>Lunch: 12:00 PM - 4:00 PM</li>
+                        <li>Dinner: 6:00 PM - 11:00 PM</li>
+                        <li>Late Night: 11:00 PM - 12:00 AM</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu & Offerings</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#contact">Contact & Reservations</a></li>
+                        <li><a href="tel:03024579048">Call Now</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i> J49P+W9V, Bypass, Haroonabad</li>
+                        <li><i class="fas fa-phone" style="margin-right: 0.5rem;"></i> <a href="tel:03024579048">0302-4579048</a></li>
+                        <li><i class="fas fa-tag" style="margin-right: 0.5rem;"></i> Rs 500 – 1,000 per person</li>
+                        <li><i class="fas fa-wheelchair" style="margin-right: 0.5rem;"></i> Wheelchair Accessible</li>
+                        <li><i class="fas fa-car" style="margin-right: 0.5rem;"></i> Free Parking Available</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> MALIK ZAHEER HOTEL. All rights reserved.</p>
+                <p style="margin-top: 0.5rem;">Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> for food lovers in Haroonabad</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // DOM Elements
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const header = document.getElementById('header');
+        const reservationForm = document.getElementById('reservationForm');
+        const currentYearSpan = document.getElementById('currentYear');
+        
+        // Set current year in footer
+        currentYearSpan.textContent = new Date().getFullYear();
+        
+        // Mobile Menu Toggle
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.setAttribute('aria-expanded', navLinks.classList.contains('active'));
+            
+            // Change icon
+            const icon = mobileMenuBtn.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.05)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+        
+        // Form submission
+        reservationForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = this.querySelector('#name').value;
+            const phone = this.querySelector('#phone').value;
+            const date = this.querySelector('#date').value;
+            const guests = this.querySelector('#guests').value;
+            
+            // Format date
+            const formattedDate = new Date(date).toLocaleDateString('en-US', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+            
+            // Show success message
+            alert(`Thank you, ${name}! Your reservation request for ${formattedDate} for ${guests} guests has been received. We will call you at ${phone} within 30 minutes to confirm.`);
+            
+            // Reset form
+            this.reset();
+            
+            // Set minimum date to today
+            setMinDate();
+        });
+        
+        // Set minimum date for reservation to today
+        function setMinDate() {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date').min = today;
+        }
+        
+        // Initialize min date
+        setMinDate();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add active class to nav links based on scroll position
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const scrollPosition = window.scrollY + 100;
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    document.querySelector(`.nav-links a[href="#${sectionId}"]`)?.classList.add('active');
+                } else {
+                    document.querySelector(`.nav-links a[href="#${sectionId}"]`)?.classList.remove('active');
+                }
+            });
+        });
+        
+        // Initialize with home active
+        document.querySelector('.nav-links a[href="#home"]').classList.add('active');
+    </script>
+</body>
+</html>
